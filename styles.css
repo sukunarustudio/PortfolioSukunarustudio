@@ -1571,6 +1571,173 @@ dialog {
   color: var(--accent-text-on-surface);
 }
 
+/* ==========================================================================
+   About Me Section (#about)
+   ========================================================================== */
+.about-section {
+  padding-block: clamp(3.5rem, 7vw, 6.5rem);
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-structural);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.about-lead {
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  line-height: 1.45;
+  color: var(--text-primary);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  max-width: 60ch;
+}
+
+.about-body {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 65ch;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.about-pillar-item {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  padding: 1.1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.about-pillar-item:hover {
+  border-color: var(--accent-brand);
+  transform: translateY(-2px);
+}
+
+.pillar-code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-text-on-surface);
+  letter-spacing: 0.04em;
+}
+
+.pillar-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.pillar-desc {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.about-profile-card {
+  background-color: var(--bg-elevated);
+  border: 1.5px solid var(--border-structural);
+  display: flex;
+  flex-direction: column;
+}
+
+.about-portrait-frame {
+  background-color: var(--bg-panel);
+  border-bottom: 1px solid var(--border-structural);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: 1rem;
+}
+
+.about-portrait-img {
+  width: auto;
+  height: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+}
+
+.about-meta-ledger {
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.about-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.85rem;
+}
+
+.about-meta-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.about-meta-row dt {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+}
+
+.about-meta-row dd {
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+.about-status-open {
+  color: var(--success-text) !important;
+}
+
+.about-card-actions {
+  padding: 0 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .about-pillars {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
 /* Contact & Social Hub Section */
 .contact-hub-section {
   padding-block: clamp(3.5rem, 7vw, 6.5rem);
