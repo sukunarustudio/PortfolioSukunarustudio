@@ -799,7 +799,7 @@ function initDialogsAndTriggers() {
       category: "RESEARCH & AUTOMATION",
       name: "Microstock Agent",
       price: "",
-      image: "assets/products/microstock-agent-snapshot.svg",
+      image: "assets/products/microstock-agent-snapshot.jpg",
       imageAlt: "Tampilan antarmuka aplikasi Microstock Agent",
       desc: "Asisten cerdas all-in-one bagi kontributor microstock untuk riset tren pasar, meracik prompt komersial, optimasi metadata SEO, hingga produksi aset motion.",
       features: [
