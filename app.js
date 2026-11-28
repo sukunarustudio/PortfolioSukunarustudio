@@ -928,7 +928,7 @@ function initDialogsAndTriggers() {
     }
     activeWorkTopic =
       found.category === "poster"
-        ? "Paket Jasa: Key Visual & Event Poster Print"
+        ? "Paket Jasa: Full Print & Promo Visual Suite"
         : "Paket Jasa: Sukunaru Feed Starter Pack";
 
     lastActiveTrigger = document.activeElement;
