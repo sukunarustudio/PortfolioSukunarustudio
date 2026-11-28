@@ -793,6 +793,23 @@ function initDialogsAndTriggers() {
         "Lisensi permanen (lifetime) untuk penggunaan komersial maupun personal."
       ],
       waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Sukunaru Filter Studio*. Mohon info langkah aktivasi dan pembayarannya.")
+    },
+    microstockagent: {
+      code: "SKN-PRD-03 // AI & MOTION SUITE",
+      category: "RESEARCH & AUTOMATION",
+      name: "Microstock Agent",
+      price: "",
+      image: "assets/products/microstock-agent-snapshot.svg",
+      imageAlt: "Tampilan antarmuka aplikasi Microstock Agent",
+      desc: "Asisten cerdas all-in-one bagi kontributor microstock untuk riset tren pasar, meracik prompt komersial, optimasi metadata SEO, hingga produksi aset motion.",
+      features: [
+        "Riset Pasar Real-Time: Analisis tren niche potensial, skor permintaan, dan tingkat saturasi kata kunci.",
+        "Prompt Generator: Peracik prompt terstruktur siap pakai untuk menghasilkan aset visual bernilai komersial tinggi.",
+        "Metadata SEO Generator: Buat judul dan 45+ keyword microstock berperingkat tinggi lengkap dengan ekspor CSV.",
+        "Motion Studio: Preset animasi seamless loop 60fps & batch rendering siap upload ke platform stock video.",
+        "Lisensi permanen (lifetime) untuk meningkatkan produktivitas kontributor microstock."
+      ],
+      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Microstock Agent*. Mohon info langkah aktivasi dan pembayarannya.")
     }
   };
 
@@ -953,8 +970,12 @@ function initDialogsAndTriggers() {
     const directProductBtn = event.target.closest("[data-direct-product]");
     if (directProductBtn && productDialog) {
       event.preventDefault();
-      const productName = directProductBtn.getAttribute("data-direct-product") || "";
-      const key = productName.toLowerCase().includes("filter") ? "filterstudio" : "vectonaru";
+      const productName = (directProductBtn.getAttribute("data-direct-product") || "").toLowerCase();
+      const key = productName.includes("filter")
+        ? "filterstudio"
+        : productName.includes("microstock")
+          ? "microstockagent"
+          : "vectonaru";
       openProductModal(key);
       return;
     }

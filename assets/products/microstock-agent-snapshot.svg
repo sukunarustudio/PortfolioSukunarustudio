@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 600" width="1024" height="600" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1024" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0E0E"/>
+      <stop offset="100%" stop-color="#151412"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8E00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF8E00" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Window Frame -->
+  <rect width="1024" height="600" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="984" height="560" rx="4" fill="#141414" stroke="#33312D" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="20" y="20" width="984" height="44" rx="4" fill="#1C1B19"/>
+  <line x1="20" y1="64" x2="1004" y2="64" stroke="#33312D" stroke-width="1.5"/>
+  <circle cx="44" cy="42" r="5" fill="#FF5F56"/>
+  <circle cx="62" cy="42" r="5" fill="#FFBD2E"/>
+  <circle cx="80" cy="42" r="5" fill="#27C93F"/>
+  <text x="108" y="46" fill="#F5F2EB" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">SUKUNARU // MICROSTOCK AGENT v1.0</text>
+  <rect x="850" y="31" width="136" height="22" rx="2" fill="#FF8E00"/>
+  <text x="918" y="46" fill="#0C0C0C" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">AGENT ACTIVE</text>
+
+  <!-- Sidebar Navigation -->
+  <rect x="20" y="64" width="210" height="516" fill="#111110"/>
+  <line x1="230" y1="64" x2="230" y2="580" stroke="#33312D" stroke-width="1.5"/>
+
+  <text x="40" y="98" fill="#8C867B" font-family="monospace" font-size="11" letter-spacing="1.2">MODULES</text>
+
+  <!-- Active Nav Item: Riset Pasar -->
+  <rect x="34" y="114" width="182" height="38" rx="2" fill="#231D15" stroke="#FF8E00" stroke-width="1"/>
+  <circle cx="52" cy="133" r="4" fill="#FF8E00"/>
+  <text x="66" y="137" fill="#F5F2EB" font-family="sans-serif" font-size="13" font-weight="bold">01. Riset Pasar</text>
+
+  <!-- Nav Item: Prompt Generator -->
+  <rect x="34" y="162" width="182" height="38" rx="2" fill="#1A1917" stroke="#2D2B27" stroke-width="1"/>
+  <circle cx="52" cy="181" r="4" fill="#FF8E00" opacity="0.7"/>
+  <text x="66" y="185" fill="#BDB7AC" font-family="sans-serif" font-size="13">02. Prompt Generator</text>
+
+  <!-- Nav Item: Metadata SEO -->
+  <rect x="34" y="210" width="182" height="38" rx="2" fill="#1A1917" stroke="#2D2B27" stroke-width="1"/>
+  <circle cx="52" cy="229" r="4" fill="#FF8E00" opacity="0.7"/>
+  <text x="66" y="233" fill="#BDB7AC" font-family="sans-serif" font-size="13">03. Metadata SEO</text>
+
+  <!-- Nav Item: Motion Studio -->
+  <rect x="34" y="258" width="182" height="38" rx="2" fill="#1A1917" stroke="#2D2B27" stroke-width="1"/>
+  <circle cx="52" cy="277" r="4" fill="#FF8E00" opacity="0.7"/>
+  <text x="66" y="281" fill="#BDB7AC" font-family="sans-serif" font-size="13">04. Motion Studio</text>
+
+  <!-- Sidebar Footer Stats -->
+  <rect x="34" y="450" width="182" height="110" rx="2" fill="#181715" stroke="#2D2B27" stroke-width="1"/>
+  <text x="48" y="474" fill="#FF8E00" font-family="monospace" font-size="11" font-weight="bold">WEEKLY TREND PULSE</text>
+  <text x="48" y="498" fill="#F5F2EB" font-family="monospace" font-size="20" font-weight="bold">+148%</text>
+  <text x="48" y="516" fill="#BDB7AC" font-family="sans-serif" font-size="11">Demand: Isometric AI &amp; Eco</text>
+  <rect x="48" y="530" width="154" height="6" rx="3" fill="#2A2825"/>
+  <rect x="48" y="530" width="124" height="6" rx="3" fill="#FF8E00"/>
+
+  <!-- Main Workspace Grid (2x2 Module Cards) -->
+  <!-- Card 1: Riset Pasar -->
+  <rect x="250" y="84" width="360" height="232" rx="3" fill="#181816" stroke="#33312D" stroke-width="1.2"/>
+  <rect x="250" y="84" width="360" height="232" rx="3" fill="url(#amberGlow)"/>
+  <text x="270" y="112" fill="#FF8E00" font-family="monospace" font-size="11" font-weight="bold">MODULE 01 // RISET PASAR</text>
+  <text x="270" y="136" fill="#F5F2EB" font-family="sans-serif" font-size="16" font-weight="bold">Niche Demand &amp; Saturation</text>
+  <!-- Bar chart -->
+  <rect x="270" y="160" width="320" height="134" rx="2" fill="#111110" stroke="#2B2926"/>
+  <text x="286" y="182" fill="#BDB7AC" font-family="monospace" font-size="11">Sustainable Packaging   [94/100]</text>
+  <rect x="286" y="190" width="286" height="8" rx="2" fill="#262421"/>
+  <rect x="286" y="190" width="268" height="8" rx="2" fill="#FF8E00"/>
+
+  <text x="286" y="218" fill="#BDB7AC" font-family="monospace" font-size="11">Cybersecurity Abstract  [88/100]</text>
+  <rect x="286" y="226" width="286" height="8" rx="2" fill="#262421"/>
+  <rect x="286" y="226" width="248" height="8" rx="2" fill="#FF8E00" opacity="0.85"/>
+
+  <text x="286" y="254" fill="#BDB7AC" font-family="monospace" font-size="11">3D Motion Loop UI       [91/100]</text>
+  <rect x="286" y="262" width="286" height="8" rx="2" fill="#262421"/>
+  <rect x="286" y="262" width="258" height="8" rx="2" fill="#4CD97B"/>
+
+  <!-- Card 2: Prompt Generator -->
+  <rect x="626" y="84" width="358" height="232" rx="3" fill="#181816" stroke="#33312D" stroke-width="1.2"/>
+  <text x="646" y="112" fill="#FF8E00" font-family="monospace" font-size="11" font-weight="bold">MODULE 02 // PROMPT GENERATOR</text>
+  <text x="646" y="136" fill="#F5F2EB" font-family="sans-serif" font-size="16" font-weight="bold">Commercial Stock Prompt</text>
+  <rect x="646" y="156" width="318" height="92" rx="2" fill="#111110" stroke="#2B2926"/>
+  <text x="660" y="180" fill="#F5F2EB" font-family="monospace" font-size="11">"Minimalist eco-friendly packaging box</text>
+  <text x="660" y="198" fill="#F5F2EB" font-family="monospace" font-size="11">on warm travertine stone, soft natural</text>
+  <text x="660" y="216" fill="#F5F2EB" font-family="monospace" font-size="11">window shadow, editorial 85mm, --ar 3:2"</text>
+  <rect x="646" y="260" width="96" height="28" rx="2" fill="#FF8E00"/>
+  <text x="694" y="278" fill="#0C0C0C" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">GENERATE</text>
+  <rect x="752" y="260" width="96" height="28" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="800" y="278" fill="#F5F2EB" font-family="monospace" font-size="11" text-anchor="middle">COPY</text>
+
+  <!-- Card 3: Metadata SEO Generator -->
+  <rect x="250" y="332" width="360" height="228" rx="3" fill="#181816" stroke="#33312D" stroke-width="1.2"/>
+  <text x="270" y="360" fill="#FF8E00" font-family="monospace" font-size="11" font-weight="bold">MODULE 03 // METADATA SEO</text>
+  <text x="270" y="384" fill="#F5F2EB" font-family="sans-serif" font-size="16" font-weight="bold">Auto Title &amp; 45+ Keywords</text>
+  <rect x="270" y="400" width="320" height="34" rx="2" fill="#111110" stroke="#2B2926"/>
+  <text x="282" y="421" fill="#4CD97B" font-family="monospace" font-size="11">TITLE: Eco Kraft Packaging Mockup Studio</text>
+  <!-- Tag chips -->
+  <rect x="270" y="446" width="84" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="312" y="462" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">sustainable</text>
+  <rect x="362" y="446" width="76" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="400" y="462" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">packaging</text>
+  <rect x="446" y="446" width="68" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="480" y="462" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">minimal</text>
+  <rect x="522" y="446" width="68" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="556" y="462" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">mockup</text>
+
+  <rect x="270" y="480" width="94" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="317" y="496" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">eco friendly</text>
+  <rect x="372" y="480" width="82" height="24" rx="2" fill="#23221F" stroke="#44413B"/>
+  <text x="413" y="496" fill="#BDB7AC" font-family="monospace" font-size="10" text-anchor="middle">branding</text>
+  <rect x="462" y="480" width="128" height="24" rx="2" fill="#231D15" stroke="#FF8E00"/>
+  <text x="526" y="496" fill="#FF8E00" font-family="monospace" font-size="10" font-weight="bold" text-anchor="middle">EXPORT CSV (45)</text>
+
+  <text x="270" y="534" fill="#8C867B" font-family="monospace" font-size="10">READY FOR: SHUTTERSTOCK • ADOBE STOCK • FREEPIK</text>
+
+  <!-- Card 4: Motion Studio -->
+  <rect x="626" y="332" width="358" height="228" rx="3" fill="#181816" stroke="#33312D" stroke-width="1.2"/>
+  <text x="646" y="360" fill="#FF8E00" font-family="monospace" font-size="11" font-weight="bold">MODULE 04 // MOTION STUDIO</text>
+  <text x="646" y="384" fill="#F5F2EB" font-family="sans-serif" font-size="16" font-weight="bold">Seamless Loop &amp; 4K Render</text>
+  <rect x="646" y="400" width="318" height="90" rx="2" fill="#111110" stroke="#2B2926"/>
+  <!-- Timeline tracks -->
+  <line x1="664" y1="425" x2="946" y2="425" stroke="#2C2A26" stroke-width="1"/>
+  <rect x="676" y="416" width="120" height="16" rx="2" fill="#FF8E00" opacity="0.85"/>
+  <rect x="804" y="416" width="110" height="16" rx="2" fill="#FF8E00" opacity="0.45"/>
+
+  <line x1="664" y1="452" x2="946" y2="452" stroke="#2C2A26" stroke-width="1"/>
+  <rect x="696" y="443" width="160" height="16" rx="2" fill="#4CD97B" opacity="0.75"/>
+
+  <line x1="664" y1="478" x2="946" y2="478" stroke="#2C2A26" stroke-width="1"/>
+  <!-- Playhead -->
+  <line x1="760" y1="406" x2="760" y2="486" stroke="#F5F2EB" stroke-width="1.5"/>
+  <polygon points="755,406 765,406 760,413" fill="#FF8E00"/>
+
+  <text x="646" y="518" fill="#BDB7AC" font-family="monospace" font-size="11">PRESET: 60FPS SEAMLESS LOOP • 4K MP4 / MOV</text>
+  <text x="646" y="536" fill="#4CD97B" font-family="monospace" font-size="10">● BATCH QUEUE: 12 MOTION ASSETS READY</text>
+</svg>

@@ -906,8 +906,14 @@ dialog {
 
 .flagship-duet {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .flagship-duet .flagship-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 .flagship-item {
