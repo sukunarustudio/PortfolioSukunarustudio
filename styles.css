@@ -409,7 +409,7 @@ dialog {
 }
 
 .theme-toggle {
-  display: inline-flex;
+  display: none;
   align-items: center;
   justify-content: center;
   width: 44px;
@@ -1024,6 +1024,14 @@ dialog {
   font-size: 0.78rem;
   color: var(--accent-text-on-surface);
   font-weight: 600;
+}
+
+/* Sembunyikan semua nominal dan indikator harga sementara */
+.product-price,
+.price-value,
+.price-caption,
+[hidden] {
+  display: none !important;
 }
 
 .product-price {

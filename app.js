@@ -575,33 +575,9 @@ function initFanPosterCarousel(filterKey = "all", initialIndex = 0) {
 }
 
 function initThemeToggle() {
-  const toggleBtn = document.getElementById("theme-toggle");
   const root = document.documentElement;
-  if (!toggleBtn) return;
-
-  const savedTheme = localStorage.getItem("sukunaru_theme");
-  if (savedTheme === "light" || savedTheme === "dark") {
-    root.setAttribute("data-theme", savedTheme);
-  }
-
-  function syncThemeUI() {
-    const current = root.getAttribute("data-theme") || "dark";
-    const isLight = current === "light";
-    toggleBtn.setAttribute("aria-pressed", String(isLight));
-    const labelText = isLight ? "Ganti ke mode gelap" : "Ganti ke mode terang";
-    toggleBtn.setAttribute("aria-label", labelText);
-    toggleBtn.setAttribute("title", labelText);
-  }
-
-  syncThemeUI();
-
-  toggleBtn.addEventListener("click", () => {
-    const current = root.getAttribute("data-theme") || "dark";
-    const next = current === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    localStorage.setItem("sukunaru_theme", next);
-    syncThemeUI();
-  });
+  root.setAttribute("data-theme", "dark");
+  localStorage.removeItem("sukunaru_theme");
 }
 
 function initMobileMenu() {
@@ -788,7 +764,7 @@ function initDialogsAndTriggers() {
       code: "SKN-PRD-01 // PRODUCTION",
       category: "VECTOR & STOCK TOOL",
       name: "Vectonaru",
-      price: "Rp 149.000",
+      price: "",
       image: "assets/products/vectonaru-snapshot.png",
       imageAlt: "Tampilan antarmuka aplikasi Vectonaru",
       desc: "Aplikasi desktop untuk convert gambar raster ke vektor bersih dan menyusun metadata judul serta kata kunci CSV microstock secara otomatis.",
@@ -799,13 +775,13 @@ function initDialogsAndTriggers() {
         "Mendukung konversi satuan gambar maupun mode pemrosesan batch banyak file sekaligus.",
         "Lisensi permanen (lifetime) tanpa biaya langganan bulanan."
       ],
-      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Vectonaru* (Rp 149.000). Mohon info langkah aktivasi dan pembayarannya.")
+      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Vectonaru*. Mohon info langkah aktivasi dan pembayarannya.")
     },
     filterstudio: {
       code: "SKN-PRD-02 // STUDIO EDITION",
       category: "PRINT & HALFTONE",
       name: "Sukunaru Filter Studio",
-      price: "Rp 129.000",
+      price: "",
       image: "assets/products/filter-studio-snapshot.jpg",
       imageAlt: "Tampilan antarmuka aplikasi Sukunaru Filter Studio",
       desc: "Aplikasi olah tekstur cetak untuk memberi efek risograph, titik raster halftone, dan grain poster otentik pada artwork grafis.",
@@ -816,7 +792,7 @@ function initDialogsAndTriggers() {
         "Pemrosesan instan tanpa beban render berat seperti pada plugin konvensional.",
         "Lisensi permanen (lifetime) untuk penggunaan komersial maupun personal."
       ],
-      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Sukunaru Filter Studio* (Rp 129.000). Mohon info langkah aktivasi dan pembayarannya.")
+      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Sukunaru Filter Studio*. Mohon info langkah aktivasi dan pembayarannya.")
     }
   };
 
@@ -835,7 +811,10 @@ function initDialogsAndTriggers() {
 
     if (codeEl) codeEl.textContent = data.code;
     if (catEl) catEl.textContent = data.category;
-    if (priceEl) priceEl.textContent = data.price;
+    if (priceEl) {
+      priceEl.textContent = data.price || "";
+      priceEl.hidden = true;
+    }
     if (titleEl) titleEl.textContent = data.name;
     if (descEl) descEl.textContent = data.desc;
     if (imgEl && data.image) {
