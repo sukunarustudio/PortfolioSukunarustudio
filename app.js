@@ -769,11 +769,12 @@ function initDialogsAndTriggers() {
       imageAlt: "Tampilan antarmuka aplikasi Vectonaru",
       desc: "Aplikasi desktop untuk convert gambar raster ke vektor bersih dan menyusun metadata judul serta kata kunci CSV microstock secara otomatis.",
       features: [
-        "Konversi raster ke format vektor EPS dan SVG bersih siap submit microstock.",
-        "Kurva presisi dan pemisahan warna otomatis tanpa anchor point berlebih.",
-        "Ekspor metadata CSV judul & keyword microstock sekali klik.",
-        "Mendukung konversi satuan gambar maupun mode pemrosesan batch banyak file sekaligus.",
-        "Lisensi permanen (lifetime) tanpa biaya langganan bulanan."
+        "Tracing Cepat & Presisi: Kurva Bézier halus dengan penyelarasan sudut dan deteksi bentuk otomatis (Rust Engine).",
+        "Layer Rapi & Anti-Celah: Potongan warna berdampingan tanpa tumpukan duplikat, tergabung per warna (Compound Path), plus trapping 1px agar bebas celah putih di Illustrator.",
+        "Editor Kanvas Bawaan: Edit langsung dengan Move (V), Node Tool (A), Shape Builder (S), dan operasi Boolean.",
+        "Ekspor SVG & EPS-10: Otomatis menghasilkan varian Isolated (transparan) dan Artwork yang kompatibel dengan Adobe Illustrator.",
+        "Auto CSV Microstock: Membuat file metadata CSV siap unggah untuk Adobe Stock & Shutterstock (judul, kategori, 35–50 kata kunci).",
+        "Batch Processing: Proses banyak gambar sekaligus dalam sekali jalan, tersedia versi Installer dan Portable."
       ],
       waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Vectonaru*. Mohon info langkah aktivasi dan pembayarannya.")
     },
