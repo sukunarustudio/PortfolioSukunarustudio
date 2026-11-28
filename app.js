@@ -779,21 +779,21 @@ function initDialogsAndTriggers() {
       waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Vectonaru*. Mohon info langkah aktivasi dan pembayarannya.")
     },
     filterstudio: {
-      code: "SKN-PRD-02 // STUDIO EDITION",
-      category: "PRINT & HALFTONE",
+      code: "SKN-PRD-02 // AFFINITY & PHOTOSHOP PLUGIN",
+      category: "AFFINITY & PHOTOSHOP PLUGIN",
       name: "Sukunaru Filter Studio",
       price: "",
       image: "assets/products/filter-studio-snapshot.jpg",
-      imageAlt: "Tampilan antarmuka aplikasi Sukunaru Filter Studio",
-      desc: "Aplikasi olah tekstur cetak untuk memberi efek risograph, titik raster halftone, dan grain poster otentik pada artwork grafis.",
+      imageAlt: "Tampilan antarmuka plugin Sukunaru Filter Studio untuk Affinity dan Photoshop",
+      desc: "Plugin olah tekstur cetak untuk Affinity & Adobe Photoshop yang menghadirkan efek risograph, titik raster halftone, dan grain poster otentik langsung di dalam alur kerja desain Anda.",
       features: [
-        "Simulasi raster halftone & riso grain real-time dengan sudut dan frekuensi titik presisi.",
-        "Koleksi preset tekstur poster khas Sukunaru Studio siap pakai.",
-        "Ekspor gambar resolusi ultra-tinggi siap cetak (300 DPI CMYK) maupun web.",
-        "Pemrosesan instan tanpa beban render berat seperti pada plugin konvensional.",
+        "Kompatibel Penuh dengan Affinity & Adobe Photoshop: Berjalan mulus sebagai plugin terintegrasi langsung di kanvas kerja Anda.",
+        "Simulasi raster halftone, dithering & riso grain real-time dengan sudut dan frekuensi titik presisi.",
+        "Koleksi preset tekstur poster khas Sukunaru Studio siap pakai dalam sekali klik.",
+        "Mendukung output resolusi ultra-tinggi siap cetak (300 DPI CMYK) maupun kebutuhan web.",
         "Lisensi permanen (lifetime) untuk penggunaan komersial maupun personal."
       ],
-      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi produk digital *Sukunaru Filter Studio*. Mohon info langkah aktivasi dan pembayarannya.")
+      waUrl: `https://wa.me/${STUDIO_WA_NUMBER}?text=` + encodeURIComponent("Halo Sukunaru Studio, saya ingin membeli lisensi resmi plugin *Sukunaru Filter Studio* (Affinity & Photoshop). Mohon info langkah aktivasi dan pembayarannya.")
     },
     microstockagent: {
       code: "SKN-PRD-03 // AI & MOTION SUITE",
